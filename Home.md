@@ -8,10 +8,14 @@ Good practices for CSS - https://github.com/AllThingsSmitty/css-protips#protips
 IDE setup and writing code
 - Prettier for Liquid:
 https://github.com/Shopify/theme-tools/tree/main/packages/prettier-plugin-liquid
+https://shopify.dev/docs/storefronts/themes/tools/liquid-prettier-plugin#use-the-plugin-in-an-editor
+
 - Visual Studio Liquid plugin:
 https://marketplace.visualstudio.com/items?itemName=sissel.shopify-liquid
+
 - Shopify template snippets:
 https://marketplace.visualstudio.com/items?itemName=killalau.vscode-liquid-snippets
+
 - ability to write code faster
 https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense
 
